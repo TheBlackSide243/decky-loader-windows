@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" width="1200" height="8" role="img" aria-label="">
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".55" stop-color="#ff4fa3"/><stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect y="2.5" width="1200" height="3" rx="1.5"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect y="2.5" width="1200" height="3" fill="url(#l)" opacity=".8"/>
+<rect y="2.5" width="140" height="3" fill="#fff" opacity=".9">
+<animate attributeName="x" values="-140;1200" dur="4.5s" repeatCount="indefinite"/>
+</rect>
+</g>
+</svg>

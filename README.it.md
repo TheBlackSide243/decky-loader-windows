@@ -1,6 +1,12 @@
 [English](README.md) | **Italiano**
 
-# Decky Manager per Windows
+<p align="center">
+  <img src="docs/readme/hero-it.svg" width="100%" alt="Decky Manager per Windows: Decky Loader dentro Steam Big Picture, in un exe minuscolo">
+</p>
+
+<p align="center">
+  <img src="docs/readme/ticker.svg" width="100%" alt="Windows 10 / 11 · C# · Steam Big Picture · Decky Loader · auto-update · 70 KB · EN / IT">
+</p>
 
 [![Latest release](https://img.shields.io/github/v/release/TheBlackSide243/decky-loader-windows?label=release&color=ff8a14)](https://github.com/TheBlackSide243/decky-loader-windows/releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/TheBlackSide243/decky-loader-windows/build.yml?branch=main)](https://github.com/TheBlackSide243/decky-loader-windows/actions/workflows/build.yml)
@@ -12,7 +18,9 @@ Un pannello di controllo minuscolo (~70 KB) che installa, avvia e tiene aggiorna
 
 Niente Python, niente Node, niente Git, nessun installer: un solo `.exe` che fa tutto.
 
-[**⬇ Scarica l'ultima versione**](../../releases/latest)
+<p align="center">
+  <a href="https://github.com/TheBlackSide243/decky-loader-windows/releases/latest"><img src="docs/readme/btn-download.svg" width="270" alt="Download"></a>
+</p>
 
 ![Decky Manager](docs/screenshot.png)
 
@@ -20,7 +28,7 @@ Niente Python, niente Node, niente Git, nessun installer: un solo `.exe` che fa 
 >
 > La guida completa, con tutti i dettagli e la disinstallazione, è in [docs/GUIDA-IT.md](docs/GUIDA-IT.md).
 
----
+<p align="center"><img src="docs/readme/rule.svg" width="100%" alt=""></p>
 
 ## Cosa fa
 
@@ -110,3 +118,9 @@ Decky Manager è distribuito con licenza MIT (vedi [LICENSE](LICENSE) e [NOTICE.
 ## Ringraziamenti
 
 Tutto il lavoro vero è del team [SteamDeckHomebrew](https://github.com/SteamDeckHomebrew), che ha scritto Decky Loader e il suo supporto a Windows. Questo progetto si limita a renderlo facile da usare su un PC Windows.
+
+<p align="center"><img src="docs/readme/footer.svg" width="100%" alt=""></p>
+
+<p align="center">
+  <sub>Le altre mie app: <a href="https://github.com/TheBlackSide243"><b>github.com/TheBlackSide243</b></a> · <a href="https://link.tbsgaming.win">link.tbsgaming.win</a></sub>
+</p>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 50" width="1200" height="50" role="img" aria-label="WINDOWS 10 / 11 · C# · STEAM BIG PICTURE · DECKY LOADER · AUTO-UPDATE · 70 KB · EN / IT">
+<defs>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="mk"><rect width="1200" height="50" fill="url(#m)"/></mask>
+<g id="seq" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="17" fill="#aeb6d6" letter-spacing="1"><text x="0.0" y="31" textLength="186.0" lengthAdjust="spacingAndGlyphs">WINDOWS 10 / 11</text><path d="M209.0 20l5 5l-5 5l-5 -5z" fill="#2DD4BF"/><text x="232.0" y="31" textLength="24.8" lengthAdjust="spacingAndGlyphs">C#</text><path d="M279.8 20l5 5l-5 5l-5 -5z" fill="#ff4fa3"/><text x="302.8" y="31" textLength="210.8" lengthAdjust="spacingAndGlyphs">STEAM BIG PICTURE</text><path d="M536.6 20l5 5l-5 5l-5 -5z" fill="#2DD4BF"/><text x="559.6" y="31" textLength="148.8" lengthAdjust="spacingAndGlyphs">DECKY LOADER</text><path d="M731.4 20l5 5l-5 5l-5 -5z" fill="#ff4fa3"/><text x="754.4" y="31" textLength="136.4" lengthAdjust="spacingAndGlyphs">AUTO-UPDATE</text><path d="M913.8 20l5 5l-5 5l-5 -5z" fill="#2DD4BF"/><text x="936.8" y="31" textLength="62.0" lengthAdjust="spacingAndGlyphs">70 KB</text><path d="M1021.8 20l5 5l-5 5l-5 -5z" fill="#ff4fa3"/><text x="1044.8" y="31" textLength="86.8" lengthAdjust="spacingAndGlyphs">EN / IT</text><path d="M1154.6 20l5 5l-5 5l-5 -5z" fill="#2DD4BF"/></g>
+</defs>
+<rect width="1200" height="50" rx="14" fill="#0a0b18"/>
+<rect x=".75" y=".75" width="1198.5" height="48.5" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1.5"/>
+<g mask="url(#mk)"><g>
+<use href="#seq" x="0.0"/><use href="#seq" x="1177.6"/><use href="#seq" x="2355.2"/>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-1177.6 0" dur="19s" repeatCount="indefinite"/>
+</g></g>
+</svg>

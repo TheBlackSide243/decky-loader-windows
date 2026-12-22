@@ -1,6 +1,12 @@
 **English** | [Italiano](README.it.md)
 
-# Decky Manager for Windows
+<p align="center">
+  <img src="docs/readme/hero-en.svg" width="100%" alt="Decky Manager for Windows: Decky Loader inside Steam Big Picture, in one tiny exe">
+</p>
+
+<p align="center">
+  <img src="docs/readme/ticker.svg" width="100%" alt="Windows 10 / 11 · C# · Steam Big Picture · Decky Loader · auto-update · 70 KB · EN / IT">
+</p>
 
 [![Latest release](https://img.shields.io/github/v/release/TheBlackSide243/decky-loader-windows?label=release&color=ff8a14)](https://github.com/TheBlackSide243/decky-loader-windows/releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/TheBlackSide243/decky-loader-windows/build.yml?branch=main)](https://github.com/TheBlackSide243/decky-loader-windows/actions/workflows/build.yml)
@@ -12,13 +18,15 @@ A tiny (~70 KB) control panel that installs, runs and keeps **[Decky Loader](htt
 
 No Python, no Node, no Git, no installer: a single `.exe` that does everything.
 
-[**⬇ Download the latest release**](../../releases/latest)
+<p align="center">
+  <a href="https://github.com/TheBlackSide243/decky-loader-windows/releases/latest"><img src="docs/readme/btn-download.svg" width="270" alt="Download"></a>
+</p>
 
 ![Decky Manager](docs/screenshot-en.png)
 
 > The interface is available in **English** and **Italian**. It follows your Windows language, and you can switch any time with **ITA | ENG** next to the title.
 
----
+<p align="center"><img src="docs/readme/rule.svg" width="100%" alt=""></p>
 
 ## What it does
 
@@ -108,3 +116,9 @@ Decky Manager is MIT licensed (see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md)
 ## Credits
 
 All the actual magic belongs to the [SteamDeckHomebrew](https://github.com/SteamDeckHomebrew) team, who wrote Decky Loader and its Windows support. This project only makes it easy to use on a Windows PC.
+
+<p align="center"><img src="docs/readme/footer.svg" width="100%" alt=""></p>
+
+<p align="center">
+  <sub>More of my apps: <a href="https://github.com/TheBlackSide243"><b>github.com/TheBlackSide243</b></a> · <a href="https://link.tbsgaming.win">link.tbsgaming.win</a></sub>
+</p>
